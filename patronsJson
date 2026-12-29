@@ -633,6 +633,11 @@
       "name": "FloatertheOtter",
       "tier": 2,
       "decks": []
+    },
+    {
+      "name": "Marisato",
+      "tier": 1,
+      "decks": []
     }
   ],
   "min_sleeve_tier": 1,
